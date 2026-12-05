@@ -1,138 +1,190 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <meta name="description" content="Nisha's personal portfolio website">
     <title>Nisha's Portfolio</title>
-
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <!-- Header -->
-    <header>
+    <header id="home">
         <h1>Nisha's Portfolio</h1>
         <p>Welcome to my personal website</p>
     </header>
 
     <!-- Navigation -->
-    <nav>
+    <nav aria-label="Main navigation">
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
+        <a href="#html-basics">HTML Basics</a>
         <a href="#contact">Contact</a>
     </nav>
 
-    <!-- Home Section -->
-    <section id="home">
-        <h2>Hello, I'm Nisha</h2>
+    <main>
 
-        <h3>Computer Science Student | Future Developer</h3>
+        <!-- Home Section -->
+        <section>
+            <h2>Hello, I'm Nisha!</h2>
+            <h3>Computer Science Student | Future Developer</h3>
 
-        <p>Welcome to my personal portfolio website!</p>
-
-        <img
-            src="./profile.jpg"
-            alt="Nisha's profile picture"
-            width="200"
-        >
-    </section>
-
-    <!-- About Section -->
-    <section id="about">
-        <h2>About Me</h2>
-
-        <p>
-            My name is Nisha. I am a Computer Science Engineering student.
-            I am interested in programming, technology and web development.
-            I enjoy learning new skills and creating innovative projects.
-            My goal is to become a successful software developer.
-        </p>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills">
-        <h2>My Skills</h2>
-
-        <ul>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>Java</li>
-            <li>Problem Solving</li>
-            <li>Communication</li>
-        </ul>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects">
-        <h2>My Projects</h2>
-
-        <article>
-            <h3>Personal Portfolio Website</h3>
             <p>
-                A personal website created using HTML and CSS
-                to introduce myself.
+                Welcome to my personal portfolio website.
+                I am passionate about technology and web development.
             </p>
-        </article>
 
-        <article>
-            <h3>Student Management System</h3>
-            <p>
-                A sample project designed to organize
-                and manage student information.
-            </p>
-        </article>
-
-        <article>
-            <h3>Simple Calculator</h3>
-            <p>
-                A sample calculator project for performing calculations.
-            </p>
-        </article>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact">
-        <h2>Contact Me</h2>
-
-        <form id="contactForm">
-
-            <label for="name">Name:</label>
-            <input
-                type="text"
-                id="name"
-                name="name"
-                placeholder="Enter your name"
-                required
+            <img
+                src="profile.jpg"
+                alt="Profile photograph of Nisha"
+                width="200"
             >
+        </section>
 
-            <label for="email">Email:</label>
-            <input
-                type="email"
-                id="email"
-                name="email"
-                placeholder="Enter your email"
-                required
-            >
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Me</h2>
 
-            <label for="message">Message:</label>
-            <textarea
-                id="message"
-                name="message"
-                rows="5"
-                placeholder="Write your message"
-                required
-            ></textarea>
+            <p>
+                My name is Nisha. I am a Computer Science
+                Engineering student at VSB Engineering College,
+                Karur. I am interested in programming, technology
+                and web development. I enjoy learning new skills
+                and creating innovative projects. I have basic
+                knowledge of HTML, CSS and Java. My goal is to
+                become a successful software developer and build
+                useful applications that solve real-world problems.
+            </p>
+        </section>
 
-            <button type="submit">Submit</button>
+        <!-- Skills Section -->
+        <section id="skills">
+            <h2>My Skills</h2>
 
-        </form>
-    </section>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Java</li>
+                <li>Problem Solving</li>
+                <li>Communication</li>
+                <li>Teamwork</li>
+            </ul>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2>My Projects</h2>
+
+            <div class="project-container">
+
+                <article class="project-card">
+                    <h3>Personal Portfolio Website</h3>
+                    <p>
+                        A personal website developed using HTML
+                        and CSS to introduce myself, my skills
+                        and my projects.
+                    </p>
+                </article>
+
+                <article class="project-card">
+                    <h3>Student Management System</h3>
+                    <p>
+                        A sample project designed to organize
+                        student details and manage student
+                        information efficiently.
+                    </p>
+                </article>
+
+                <article class="project-card">
+                    <h3>Four Operation Calculator</h3>
+                    <p>
+                        A calculator application that performs
+                        addition, subtraction, multiplication
+                        and division.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- HTML Basics Section -->
+        <section id="html-basics">
+            <h2>What is HTML?</h2>
+
+            <p>
+                HTML stands for HyperText Markup Language.
+                It is the standard language used to create
+                and structure web pages. HTML tags are keywords
+                written inside angle brackets that tell the
+                browser how to display content. Examples include
+                headings, paragraphs, images and links. Attributes
+                provide additional information about HTML elements.
+                For example, the src attribute specifies an image
+                location, while alt provides alternative text.
+                Semantic elements such as header, nav, main,
+                section, article and footer describe the meaning
+                of different parts of a webpage. They improve
+                accessibility and help search engines understand
+                webpage content. HTML works together with CSS
+                and JavaScript to create interactive and
+                attractive websites.
+            </p>
+
+            <p>
+                Reference:
+                <a
+                    href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Read the MDN HTML Basics Guide
+                </a>
+            </p>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form id="contactForm">
+
+                <label for="name">Full Name:</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name"
+                    required
+                >
+
+                <label for="email">Email Address:</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="message">Message:</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="Write your message"
+                    required
+                ></textarea>
+
+                <button type="submit">Submit</button>
+
+            </form>
+        </section>
+
+    </main>
 
     <!-- Footer -->
     <footer>
@@ -145,13 +197,11 @@
         const form = document.getElementById("contactForm");
 
         form.addEventListener("submit", function(event) {
-
             event.preventDefault();
 
             alert("Thank you! Your form was submitted successfully!");
 
             form.reset();
-
         });
     </script>
 
